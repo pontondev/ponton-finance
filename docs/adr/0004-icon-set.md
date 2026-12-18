@@ -1,6 +1,6 @@
 # ADR-0004: Icon set — Phosphor
 
-- **Status:** Accepted
+- **Status:** Superseded by [ADR-0008](0008-platform-google-sheets.md) (2026-12-18)
 - **Date:** 2026-12-18
 - **Amends:** SPEC §7 (chooses the icon set the spec left open)
 

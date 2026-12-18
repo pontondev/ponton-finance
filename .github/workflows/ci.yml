@@ -1,0 +1,17 @@
+# Phase 0 CI: run the spike's tests. Phase 1 replaces this with lint, typecheck, tests, build, gitleaks.
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node --test 'test/*.test.js'
+        working-directory: spike/sheets

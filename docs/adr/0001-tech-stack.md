@@ -1,6 +1,6 @@
 # ADR-0001: Tech stack
 
-- **Status:** Accepted
+- **Status:** Superseded by [ADR-0008](0008-platform-google-sheets.md) (2026-12-18)
 - **Date:** 2026-12-18
 - **Amends:** SPEC §2.1 (chooses the framework the spec left open)
 

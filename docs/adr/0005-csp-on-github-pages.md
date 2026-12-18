@@ -1,6 +1,6 @@
 # ADR-0005: Content Security Policy on GitHub Pages
 
-- **Status:** Accepted
+- **Status:** Superseded by [ADR-0008](0008-platform-google-sheets.md) (2026-12-18)
 - **Date:** 2026-12-18
 - **Amends:** SPEC §8 ("set a strict Content Security Policy")
 

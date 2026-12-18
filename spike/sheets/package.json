@@ -1,0 +1,8 @@
+{
+  "name": "ponton-sheets-spike",
+  "private": true,
+  "description": "Phase 0 Apps Script spike. Code.js is pasted into Apps Script; its pure functions are tested here with node:test.",
+  "scripts": {
+    "test": "node --test 'test/*.test.js'"
+  }
+}

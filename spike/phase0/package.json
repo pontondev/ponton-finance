@@ -1,9 +1,0 @@
-{
-  "name": "ponton-phase0-spike",
-  "private": true,
-  "type": "module",
-  "description": "Phase 0 feasibility spike: dependency-free on purpose. Tests use node:test.",
-  "scripts": {
-    "test": "node --test 'test/*.test.js'"
-  }
-}

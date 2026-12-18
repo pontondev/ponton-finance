@@ -1,6 +1,6 @@
 # ADR-0003: Google auth method in a backend-less PWA
 
-- **Status:** Proposed. The decision is made after the Phase 0 device results.
+- **Status:** Superseded by [ADR-0008](0008-platform-google-sheets.md) (2026-12-18)
 - **Date:** 2026-12-18
 - **Amends:** SPEC §2.3. Possibly §8, if method C wins.
 
