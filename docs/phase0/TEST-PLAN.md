@@ -7,7 +7,8 @@ Drop a file → it gets processed with no device on → you approve on your iPho
 for the 5-minute timer). Everything uses **synthetic sample data**; no real statements.
 
 ## A. Setup (Mac, in a browser)
-1. In Google Drive choose **New → Google Sheets → Blank spreadsheet** and name it `Ponton Spike`.
+1. Open `Ponton/Ponton Spike` in Google Drive. (If it doesn't exist yet, create a blank Google Sheet
+   with that name. `setup` puts it in a `Ponton` folder for you.)
 2. In the sheet, choose **Extensions → Apps Script**. Delete everything in `Code.gs` and paste in
    the whole of [`spike/sheets/Code.js`](https://raw.githubusercontent.com/pontondev/ponton-finance/claude/dazzling-shannon-l4e6tb/spike/sheets/Code.js).
    Save with ⌘S.
