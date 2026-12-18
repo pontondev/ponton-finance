@@ -14,7 +14,7 @@ for the 5-minute timer). Everything uses **synthetic sample data**; no real stat
    Save with ⌘S.
 3. Click the **gear (Project Settings)** and check **Time zone** is Honolulu (or wherever you are).
    The spreadsheet will be set to match.
-4. Back in the editor, pick **`setup`** in the function dropdown and click **Run**. Approve the
+4. Back in the editor, make sure the function dropdown (next to Run) says **`setup`**, then click **Run**. Approve the
    permission prompts:
    - **Review permissions** → pick your account.
    - "**Google hasn't verified this app**" → **Advanced → Go to Ponton Spike (unsafe)**. It's your

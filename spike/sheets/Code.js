@@ -4,8 +4,14 @@
  * Paste this whole file into Extensions → Apps Script (replacing Code.gs), save, run `setup` once.
  * Throwaway code: Phase 1 rebuilds this properly in TypeScript with a build step and full tests.
  *
- * Layout: PURE FUNCTIONS first (no Google services; unit-tested in Node), then the Apps Script part.
+ * Layout: `setup` first (the editor's Run button defaults to the first function in the file), then
+ * PURE FUNCTIONS (no Google services; unit-tested in Node), then the rest of the Apps Script part.
  */
+
+/** ▶ Select this in the function dropdown and click Run, once. Safe to run again. */
+function setup() {
+  setupImpl_();
+}
 
 /* ============================================================== PURE FUNCTIONS */
 
@@ -221,8 +227,7 @@ function getOrCreateSheet_(ss, name) {
   return ss.insertSheet(name);
 }
 
-/** Run once from the Apps Script editor. Safe to run again. */
-function setup() {
+function setupImpl_() {
   const t0 = Date.now();
   const ss = SpreadsheetApp.getActive();
   ss.setSpreadsheetTimeZone(Session.getScriptTimeZone()); // dates: one timezone for script and sheet
