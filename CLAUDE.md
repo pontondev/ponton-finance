@@ -50,6 +50,6 @@ edited). Amendments and decisions: `docs/adr/` (the index is in `docs/adr/README
 5. Military Retirement. 6. Planning. 7. Public release.
 
 ## Commands
-- Phase 0 spike tests: `node --test spike/phase0/test/`
+- Phase 0 spike tests: `node --test 'spike/phase0/test/*.test.js'`
 - Serve the spike locally: `npx serve spike/phase0` (Google sign-in needs an origin registered on the
   OAuth client, so real auth testing happens on the deployed Pages URL).
